@@ -5,3 +5,4 @@
 - https://css-tricks.com/almanac/ --> wat alles is
 - What the font 
 - Prettier --> plug in voor css (code mooier maken)
+- bart.ai --> betere versie van chatgpt
