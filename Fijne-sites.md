@@ -1,0 +1,4 @@
+-	Canisuse.nl
+-	Mdn 
+-	Dribble.com --> soort van pinterest
+-	www.w3schools.com
