@@ -62,13 +62,13 @@ Basic layout bijvoorbeeld goed bij methodisch handelen voor de opdrachtgever.
 
 Google Fonts is gebruikelijk. Echter wanneer je erg veel 'traffic' op je website begint te krijgen moet je wel gaan betalen voor fonts. Nike betaalt 1 miljoen voor een font. We gebruiken binnen css ook @font face. Dit wordt ook veel gebruikt en je leert dus beide te implementeren.
 
-Inspecteren —> netwerk
+Inspecteren —> netwerk (dit is om een font te kunnen bekijken/overnemen)
 
 Font squirrel —> webfont generator
 
 Truetype —> ttf
 
-<em> —> emphasize
+'< em >' —> emphasize (de haakjes horen dichter bij em te staan maar dit pakt github niet goed op)
 
 Min content —> zorgt dat dingen onder elkaar komen te staan in een grid
 
