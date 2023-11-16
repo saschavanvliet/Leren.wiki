@@ -3,4 +3,5 @@
 - Dribble.com --> soort van pinterest
 - www.w3schools.com
 - https://css-tricks.com/almanac/ --> wat alles is
-- What the font
+- What the font 
+- Prettier --> plug in voor css (code mooier maken)
