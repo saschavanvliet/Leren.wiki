@@ -1,22 +1,29 @@
-## Week 1
+## Dit zijn gewoon aantekeningen die gemaakt zijn tijdens de CSS Challenges!
 
-## Week 2
+### Week 1
 
-## Week 3
+### Week 2
 
-## Week 4 - Positioneren
+### Week 3
+
+### Week 4 - Positioneren
 
 MOET NOG GOED UITGESCHREVEN WORDEN
 
 Je kan left en top gebruiken, maar ook right en bottom om iets te verplaatsen. Translate is tegenwoordig echter meer gebruikelijk. 
 Translate: 1.25em 1.25em;
-Transform:translateX(1.25em)
+Transform:translateX(1.25em). Dit laatste is dus meer wiskundig met haakjes.
 
-Absolute is ten opzichte van de parent. De parent moet dan wel relatief zijn. Iig niet static.
+Absolute betekent iets dat ten opzichte staat van de parent. De parent moet dan wel relatief zijn. SOWIESO NIET STATIC!
+
 Vanaf de top 100% naar beneden wanneer je iets bijvoorbeeld net aan de onderkant wil zetten. Dus exact gelijk. 
+
 Fixed gebruik je wanneer je iets op de vaste plek binnen het scherm wil zetten; dus niet ten opzichte van de parent.
+
 Inset: 0 --> in een keer bottom nul, top nul etc
+
 Position sticky: wanneer iets fixed wordt op een bepaald punt (dus bijv bij een evenementenoverzicht ofzo).
+
 Z-index is driedimensionaal en daarmee kan je dingen op elkaar zetten.
 
 Ul --> unordered list
@@ -53,6 +60,8 @@ Basic layout bijvoorbeeld goed bij methodisch handelen voor de opdrachtgever.
 
 ## Week 5 - Fonts
 
+Google Fonts is gebruikelijk. Echter wanneer je erg veel 'traffic' op je website begint te krijgen moet je wel gaan betalen voor fonts. Nike betaalt 1 miljoen voor een font. We gebruiken binnen css ook @font face. Dit wordt ook veel gebruikt en je leert dus beide te implementeren.
+
 Inspecteren —> netwerk
 
 Font squirrel —> webfont generator
@@ -63,10 +72,10 @@ Truetype —> ttf
 
 Min content —> zorgt dat dingen onder elkaar komen te staan in een grid
 
-Skew is wanneer je het scheef trekt en wanneer de letters wel recht blijven
+Skew is wanneer je het scheef trekt en wanneer de letters wel recht blijven. Dit is anders dan wanneer je rotate gebruikt.
 
 Pen maken van “live” in de codepen en dan kom je in de code
 
 Transparant wit is bijvoorbeeld fff3
 
-Cursor
+Cursor kan je veranderen naar een plaatje
