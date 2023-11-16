@@ -1,4 +1,6 @@
--	Canisuse.nl
--	Mdn 
--	Dribble.com --> soort van pinterest
--	www.w3schools.com
+- Canisuse.nl
+- Mdn 
+- Dribble.com --> soort van pinterest
+- www.w3schools.com
+- https://css-tricks.com/almanac/  wat alles is
+- What the font
