@@ -58,7 +58,7 @@ dus bijv: --white
 Basic layout bijvoorbeeld goed bij methodisch handelen voor de opdrachtgever.
 
 
-## Week 5 - Fonts
+### Week 5 - Fonts
 
 Google Fonts is gebruikelijk. Echter wanneer je erg veel 'traffic' op je website begint te krijgen moet je wel gaan betalen voor fonts. Nike betaalt 1 miljoen voor een font. We gebruiken binnen css ook @font face. Dit wordt ook veel gebruikt en je leert dus beide te implementeren.
 
