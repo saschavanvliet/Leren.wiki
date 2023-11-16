@@ -2,5 +2,5 @@
 - Mdn 
 - Dribble.com --> soort van pinterest
 - www.w3schools.com
-- https://css-tricks.com/almanac/  wat alles is
+- https://css-tricks.com/almanac/ --> wat alles is
 - What the font
