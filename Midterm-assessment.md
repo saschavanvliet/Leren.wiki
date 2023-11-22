@@ -5,4 +5,10 @@ Tijdens de midterm assessment kreeg ik allerlei feedbackpunten om vervolgens ste
 Ik ben erachter gekomen dat ik toch minder kan in een bepaalde tijd dan dat ik denk. Ik heb vroeger nooit intens veel moeite hoeven doen voor school en nu kom ik mezelf daarin wel tegen. Ik liep vroeger eigenlijk nooit echt bij en ik haalde het altijd op het einde in, maar dat is niet mogelijk met een opleiding als deze. Daarnaast merk ik ook dat mijn praktische vaardigheden belabberd zijn. Ik ben heel goed in leren en dingen stampen, maar op praktisch gebied ben ik gewoon echt een beginner. Ik vind het ook lastig om strak te moeten plannen en mij hieraan te houden. 
 
 ## Wat ga ik doen met deze feedback?
-Ik ben al begonnen met het implementeren van de feedback, want ik probeer bijvoorbeeld steeds meer bij te blijven met de opdrachten en de stof. Daarnaast leer ik ook steeds meer op te komen voor mijzelf, omdat dit anders gewoon mijn resultaten beinvloedt. Ik breng veel in in de groepsopdrachten en ik vraag ook aan mijn teamleden of zij af en toe een stapje terug kunnen zetten en minder willen doen (zodat de verdeling weer evenredig is). 
+Ik ben al begonnen met het implementeren van de feedback, want ik probeer bijvoorbeeld steeds meer bij te blijven met de opdrachten en de stof. Daarnaast leer ik ook steeds meer op te komen voor mijzelf, omdat dit anders gewoon mijn resultaten beinvloedt. Ik breng veel in in de groepsopdrachten en ik vraag ook aan mijn teamleden of zij af en toe een stapje terug kunnen zetten en minder willen doen (zodat de verdeling weer evenredig is). Hieronder zal ik ook even in bulletpoints aangeven van wat ik op dit moment belangrijk vind als het gaat om het implementeren van de feedback.
+
+1. Bijlopen met de stof en niet meer uitstellen
+2. Meer inbrengen in groepsopdrachten
+3. Goede planningen en taakverdelingen maken
+4. Meer zeggen wat je ergens echt van vindt
+5. Hulp vragen aan docenten als dingen echt niet lukken
