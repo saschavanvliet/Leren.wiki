@@ -24,3 +24,5 @@ Css fonts [[tasks.com](http://tasks.com/)](http://tasks.com) —> zien welke fon
 30 is een goede regellengte: max width: 30 EM, niet langer dan 10 tot 12 woorden!
 
 REM kijkt niet naar de parent maar de root, dus de algemene font size
+
+Format document in css --> maakt de css gestructureerd en netjes!
