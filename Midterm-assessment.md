@@ -15,6 +15,8 @@ Reparatie: 1.3, 2.2, 3.2, 3.3
 
 Maak je WCAG test af en presenteer deze aan een docent. Pas de toegankelijkheidsprincipes in de code toe op de opdracht voor de opdrachtgever, vraag feedback (in issues) op de opdracht en laat zien dat je die feedback verwerkt hebt.
 
+https://dlo.mijnhva.nl/d2l/lms/competencies/rubric/rubrics_assessment_results.d2l?ou=536599&evalObjectId=230507&evalObjectType=1&userId=214260&rubricId=44489&groupId=0&d2l_body_type=5&closeButton=1&showRubricHeadings=0
+
 ## Wat reflecteer ik hieruit voor mijzelf
 Ik ben erachter gekomen dat ik toch minder kan in een bepaalde tijd dan dat ik denk. Ik heb vroeger nooit intens veel moeite hoeven doen voor school en nu kom ik mezelf daarin wel tegen. Ik liep vroeger eigenlijk nooit echt bij en ik haalde het altijd op het einde in, maar dat is niet mogelijk met een opleiding als deze. Daarnaast merk ik ook dat mijn praktische vaardigheden belabberd zijn. Ik ben heel goed in leren en dingen stampen, maar op praktisch gebied ben ik gewoon echt een beginner. Ik vind het ook lastig om strak te moeten plannen en mij hieraan te houden. 
 ### Positieve reflectie
