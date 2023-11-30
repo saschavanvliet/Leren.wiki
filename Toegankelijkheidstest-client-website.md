@@ -24,7 +24,10 @@ Echter hebben we in de vorige sprint niet verder gekeken naar de primaire kleure
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/EQey5Lo.png">
 
 ### Handmatige test 
-Ik heb vier verschillende handmatige tests uitgevoerd om te kijken naar de toegankelijkheid van de website.
+Ik heb vier verschillende handmatige tests uitgevoerd om te kijken naar de toegankelijkheid van de website. Dit zijn namelijk: de keyboard test, de screenreader test, de interactieve test en de headings en landmark test. Deze testen zullen hieronder uitgelegd worden.
+
+#### Keyboard test
+Allereerst de keyboard test. Deze scoorde naar mijn mening heel slecht, omdat ik amper ergens naartoe geleid werd vanuit de tab toets. Ik werd eerst naar het hamburgermenu geleid, vervolgens naar de kopjes 'mijn huis' en 'profiel' waarna ik verder nergens anders binnen de website zelf geleid werd. Dit is best wel slecht, want dat betekent dat mensen die niet in staat zijn een muis te gebruiken zichzelf niet op onze website kunnen laten navigeren.
 
 ### Wat heb ik aangepast in de nieuwe website aan de hand van deze resultaten?
 In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist contrast en daarnaast de secundaire kleuren mee te nemen. Zo heb ik bijvoorbeeld de header bruin gemaakt en dit heeft een beter contrast met wit en blauw. Zo ook heb ik ervoor gezorgd dat de alt teksten toegankelijker zijn door ze een duidelijkere naam te geven die de inhoud omvat.  
