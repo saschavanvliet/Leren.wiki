@@ -43,3 +43,15 @@ Hieronder zie je hoe de website er nu uitziet in contrast met de oranje banner. 
 
 <img width="947" alt="image" src="https://github.com/saschavanvliet/Leren/assets/144007519/fc0785c8-9c4c-418e-82ae-9298ccdf2170">
 
+#### Interactieve elements tests
+In dit onderdeel word er gekeken of onderdelen wellicht een goede hover hebben om duidelijk over te komen. Op een website wil je dingen kunnen aanklikken, zoals links en knoppen. Maar hoe weet je wat je kunt aanklikken? Daarvoor zijn "aanknopingspunten" belangrijk. Dit zijn visuele hints die vertellen dat iets aanklikbaar is. Bijvoorbeeld, als je een link ziet, is het handig als die link onderstreept is, zodat je weet dat je erop kunt klikken.
+
+Het is ook belangrijk dat als je met je muis over iets beweegt, je ziet dat het aanklikbaar is. Dat noemen we de "hover-state". Maar dit moet niet alleen voor muizen gelden, want mensen gebruiken ook touchscreens. Dus de aanknopingspunten moeten altijd duidelijk zijn, niet alleen als je er met je muis overheen gaat.
+
+Zie hieronder het verschil wanneer je over de knoppen heen hovert. Doordat de kleur verandert na het hoveren is het voor de gebruiker duidelijk dat er wat gebeurt als je erop klikt.
+
+<img width="653" alt="image" src="https://github.com/saschavanvliet/Leren/assets/144007519/24a374e7-1406-485d-8876-884b6afe79cf">
+
+<img width="623" alt="image" src="https://github.com/saschavanvliet/Leren/assets/144007519/ab3a531b-c505-4e69-9e42-c1962ca89dd5">
+
+
