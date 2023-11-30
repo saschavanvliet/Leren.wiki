@@ -32,9 +32,6 @@ Allereerst de keyboard test. Deze scoorde naar mijn mening heel slecht, omdat ik
 #### Screenreader test
 De screenreader test was ook niet helemaal top, omdat de alt teksten van de foto's van de huizen niet heel duidelijk gedefinieerd waren. Zo had het plaatje binnen de eerste kolom bijvoorbeeld de naam 'funda_1' gekregen. Voor mij is het al niet duidelijk wat hiermee bedoeld wordt en laat staan voor iemand die niet kan zien wat er daadwerkelijk staat. Om dit probleem te verhelpen ga ik de alt teksten aanpassen naar: foto_huis1 en foto_huis2 etcetera. 
 
-### Wat heb ik verder aangepast in de nieuwe website aan de hand van deze resultaten?
-In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist contrast en daarnaast de secundaire kleuren mee te nemen. Zo heb ik bijvoorbeeld de header bruin gemaakt en dit heeft een beter contrast met wit en blauw. Hieronder zie je hoe ik de aanpassingen heb gedaan in de website. 
-
 <img width="477" alt="image" src="https://github.com/saschavanvliet/Leren/assets/144007519/38bb486c-857f-444d-9d38-bbd8c4dd0e2c">
 
 <img width="658" alt="image" src="https://github.com/saschavanvliet/Leren/assets/144007519/8ead6b33-dfe6-431f-a20d-c0378bc74037">
@@ -54,4 +51,16 @@ Zie hieronder het verschil wanneer je over de knoppen heen hovert. Doordat de kl
 
 <img width="623" alt="image" src="https://github.com/saschavanvliet/Leren/assets/144007519/ab3a531b-c505-4e69-9e42-c1962ca89dd5">
 
+#### Heading en landmarks tests
+Koppen en landmark-elementen zijn als wegwijzers op een website. Ze zorgen voor een logische structuur en helpen mensen met hulpmiddelen zoals screenreaders om de pagina gemakkelijker te begrijpen en te navigeren.
 
+Belangrijke punten:
+
+Koppen (h1-h6) moeten op een logische manier worden gebruikt. Ze geven de hiërarchie van informatie weer. Het is belangrijk dat de visuele stijl van de koppen niet de enige gids is, omdat mensen met visuele beperkingen dit niet kunnen zien.
+
+Landmark-elementen zorgen ervoor dat mensen specifieke delen van de pagina kunnen overslaan. Bijvoorbeeld, het hoofdgedeelte van de pagina () of het navigatiemenu () zijn belangrijke delen. 
+
+In de client website is dit dus niet mogelijk, omdat de tab toets het niet goed doet.
+
+### Wat heb ik verder aangepast in de nieuwe website aan de hand van deze resultaten?
+In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist contrast en daarnaast de secundaire kleuren mee te nemen. Zo heb ik bijvoorbeeld de header bruin gemaakt en dit heeft een beter contrast met wit en blauw. Hieronder zie je hoe ik de aanpassingen heb gedaan in de website. 
