@@ -1,3 +1,6 @@
+Ik zie dat ik op dit moment drie checkpoints moet inhalen en de andere checkpoints zijn gewoon checkpoints waar we na de midterm niks nog voor hoefden in te leveren. Ik heb geprobeerd een zo goed mogelijk overzicht te maken en voor mij is het nu redelijk duidelijk. 
+
+<details>
 Css grid – 1.4.3/1.2.2
 
 Mobile first – 1.1.2
@@ -59,5 +62,4 @@ Voor welke indicator mis ik nog dingen voor de endterm die ik wel had in de midt
 1.5.3 Zelfreflectie indicatoren
 
 1.2.3???
-
-Ik zie dat ik op dit moment drie checkpoints moet inhalen en de andere checkpoints zijn gewoon checkpoints waar we na de midterm niks nog voor hoefden in te leveren. Ik heb geprobeerd een zo goed mogelijk overzicht te maken en voor mij is het nu redelijk duidelijk. 
+</details>
