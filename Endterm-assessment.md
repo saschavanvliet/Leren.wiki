@@ -1,10 +1,14 @@
 Ik zie dat ik op dit moment drie checkpoints moet inhalen en de andere checkpoints zijn gewoon checkpoints waar we na de midterm niks nog voor hoefden in te leveren. Ik heb geprobeerd een zo goed mogelijk overzicht te maken en voor mij is het nu redelijk duidelijk. 
 
+Iets over indicatoren
+
 ### Wat heb ik geleerd ten opzichte van de midterm assessment?
 
 ### Positieve punten
 
 ### Minder goede punten
+
+### Feedback Koop
 
 
 <details> <summary> Indicatoren </summary>
