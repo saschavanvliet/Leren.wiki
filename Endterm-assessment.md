@@ -27,6 +27,7 @@ We hebben op de opleiding gewerkt aan de hand van indicatoren. Deze werden nagev
 Ik zie dat ik op dit moment drie checkpoints moet inhalen en de andere checkpoints zijn gewoon checkpoints waar we na de midterm niks nog voor hoefden in te leveren. Ik heb geprobeerd een zo goed mogelijk overzicht te maken en voor mij is het nu redelijk duidelijk welke checkpoints ik nog moet behandelen. 
 
 <details> <summary> Indicatoren </summary>
+
 Css grid – 1.4.3/1.2.2
 
 Mobile first – 1.1.2
@@ -75,7 +76,7 @@ Eventlisteners – 1.1.2/1.4.3
 
 Toegankelijkheid/we love web – 1.5.1
 
-Voor welke indicator mis ik nog dingen voor de endterm die ik wel had in de midterm?
+#### Voor welke indicator mis ik nog dingen voor de endterm die ik wel had in de midterm?
 
 1.1.1 Development lifecycle – Startup website
 
