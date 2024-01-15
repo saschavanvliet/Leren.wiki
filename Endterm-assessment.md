@@ -22,7 +22,9 @@ Van Koop kreeg ik als feedback om toch net iets beter op te letten op de details
 
 ## Wat heb ik tot nu toe geleerd?
 
-We hebben op de opleiding gewerkt aan de hand van indicatoren. Deze werden nagevinkt door middel van checkpoints en zo kunnen leraren zien of een bepaalde stof al behandeld/nagekeken is of niet. Ik heb een verzameling gemaakt van de verschillende onderwerpen die behandeld zijn tijdens het gehele eerste semester en de bijbehorende indicatoren.
+We hebben op de opleiding gewerkt aan de hand van indicatoren. Deze werden nagevinkt door middel van checkpoints en zo kunnen leraren zien of een bepaalde stof al behandeld/nagekeken is of niet. We hebben tijdens de les een verzameling gemaakt van de verschillende onderwerpen die behandeld zijn tijdens het gehele eerste semester en de bijbehorende indicatoren. Dit hebben we gedaan aan de hand van post its, waarbij we allerlei principes en conventies onderverdeelden in verschillende fases van de development-lifecycle. In de foto hieronder zie je hoe we dit hebben gedaan.
+
+![Afbeelding van WhatsApp op 2024-01-08 om 10 36 44_a3b81e3e](https://github.com/saschavanvliet/Leren/assets/144007519/7ab29b0e-8184-46dc-a015-2a2dd09c6122)
 
 Ik zie dat ik op dit moment drie checkpoints moet inhalen en de andere checkpoints zijn gewoon checkpoints waar we na de midterm niks nog voor hoefden in te leveren. Ik heb geprobeerd een zo goed mogelijk overzicht te maken en voor mij is het nu redelijk duidelijk welke checkpoints ik nog moet behandelen. 
 
