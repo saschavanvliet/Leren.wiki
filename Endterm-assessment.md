@@ -1,4 +1,4 @@
-Na de periode van de midterm assessment heb ik veel geleerd over mijzelf. Zo weet ik dat ik dingen op deze opleiding moet gaan bijhouden, omdat ik anders te ver ga achterlopen. Bij deze opleiding moet je echt goed bij lopen en anders loop je alweer heel veel mis. Ik heb dus deze periode begonnen met een andere aanpak. Zo heb ik telkens de deeltaken goed bijgehouden en ik heb goed opgelet wat ik bij welk checkpoint moet inleveren. Dit gaat niet altijd even gestructureerd, maar op zijn minst liep ik telkens redelijk goed bij. 
+Na de periode van de midterm assessment heb ik veel geleerd over mijzelf. Zo weet ik dat ik dingen op deze opleiding moet gaan bijhouden, omdat ik anders te ver ga achterlopen. Bij deze opleiding moet je echt goed bijlopen want anders loop je alweer heel veel mis. Ik ben dus deze periode begonnen met een andere aanpak. Zo heb ik telkens de deeltaken goed bijgehouden en ik heb goed opgelet wat ik bij welk checkpoint moet inleveren. Dit gaat niet altijd even gestructureerd, maar op zijn minst liep ik telkens redelijk goed bij. 
 
 ### Positieve punten
 
@@ -6,7 +6,7 @@ Zoals eerder vermeld ben ik in de opleiding meer gestructureerd te werk gegaan. 
 
 ### Minder goede punten
 
-Ik kan soms redelijk chaotisch zijn in mijn hoofd en de enige manier hoe dat opgelost kan worden is als dingen heel logisch in een rijtje bijvoorbeeld bij elkaar staan. In de laatste drie sprints waren er vaak dingen waar ik tegenaan liep als het ging om code, maar gaandeweg leerde ik steeds beter hoe ik de problemen kon oplossen. Zelf vind ik het eigenlijk helemaal niet prettig om dingen na te moeten vragen.
+Ik kan soms redelijk chaotisch zijn in mijn hoofd en de enige manier hoe dat opgelost kan worden is als dingen heel logisch in een rijtje bijvoorbeeld bij elkaar staan. Zo heb ik ook vaak het probleem dat ik een opdracht half lees. Ik begin bijvoorbeeld met punt 1 en ik ga onbewust zelf invullen wat ik verder moet doen (zoals issues inschieten op een bepaalde manier), terwijl dit gewoon beschreven staat in het stuk tekst dat vanuit de opleiding was aangeleverd. In de laatste drie sprints waren er vaak dingen waar ik tegenaan liep als het ging om code, maar gaandeweg leerde ik steeds beter hoe ik de problemen kon oplossen. Zelf vind ik het eigenlijk helemaal niet prettig om dingen na te moeten vragen.
 
 ### Persoonlijke groei
 
