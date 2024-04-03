@@ -1,6 +1,8 @@
 ## Reflectie na endterm assessment
 Na de endterm (na de herkansing ook) heb ik als feedback gekregen dat ik goed bezig ben met mezelf meer leren over het coderen. Ik was bijvoorbeeld begonnen met youtube filmpjes kijken over media queries en ik heb een groot gedeelte van een online html/css cursus gedaan. Nadat ik het assessment gehaald had bij de herkansing had ik meer motivatie om aan de slag te gaan. Deze motivatie was namelijk iets ingedimd nadat ik het niet in een keer had gehaald. Ik verwachtte dat namelijk wel op dat moment. Ik had heel veel checkpoints en ik had overal bewijslast voor. Maar het was helaas net niet goed genoeg in het begin. 
 
+Ander feedback dat ik kreeg was dat ik meer moest letten op mijn werkhouding. Dit hield in dat ik meer aanwezig moest zijn en dat ik bij de opdrachtgever ook meer naar voren moest komen met opmerkingen en vragen bijvoorbeeld.
+
 Ik heb de feedback die ik tijdens de endterm heb gekregen niet voor lief genomen ik ben naar de bieb gegaan om boeken te lenen. Helaas heb ik niet alles kunnen meenemen vanwege een te gelimiteerd abonnement, maar ik heb wel in de bieb zelf dingen gelezen over Javascript. Ik vind Javascript een erg complexe taal en aangezien Node.JS (waar we nu mee werken) gebaseerd is op Javascript is het van belang dat ik mijzelf hierin meer comfortabel maak.
 
 
