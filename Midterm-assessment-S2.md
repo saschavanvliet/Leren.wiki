@@ -8,3 +8,14 @@ Op 9 april 2024 heb ik een assessment gedaan voor de midterm van het tweede seme
 
 ## Positieve punten:
 Volgens Krijn is het goed dat ik van plan ben iets te doen met de uitleg en dat ik me bewust ben van hoe het er nu aan toegaat. Ik heb een positieve instelling en ik behoud deze mindset, zelfs als ik erg achterloop. Ik ben ook echt van plan om het te halen en ik wil heel graag dat het lukt. Ik ben ook van plan om een node.js cursus te doen en meer bij te blijven met de stof. Daarnaast wil ik mijn slechte patroon aanpassen door meer op tijd te slapen en een beter levenspatroon aan te houden. Dit is moeilijker dan dat het lijkt wanneer je in zo'n vicieuze cirkel bent beland. 
+
+## Stappenplan:
+- Goede planning maken met indicatoren en wanneer ik ze wil checkpointen
+- Meer komen en ook echt opletten
+- Planning maken om stof te leren
+- Node.js cursus maken
+- ^ Dit gaat over meer structuur in mijn leven ook, maar ik moet ook mijn levensomstandigheden zelf verbeteren
+    - Meer water drinken
+    - Beter slaappatroon
+    - Meer opruimen en minder chaotisch leven
+    - Dingen durven vragen
